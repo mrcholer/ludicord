@@ -80,6 +80,12 @@ client bundler and separate Node server graph. No Vite configuration is needed.
 
 ## Verification limits
 
+Chromium CI verifies production Activity launch and automatic WebSocket
+reconnect. Its Phaser and Three.js checks also verify renderer replacement on
+Fast Refresh, preservation of parent Activity state, and cleanup on navigation.
+Live validation on a physical phone and with two concurrent Discord users
+remains open. [Discord and renderer milestone](https://github.com/mrcholer/ludicord/milestone/3)
+
 The isolated compatibility fixtures exercise Phaser 3.90.0 with Canvas/Arcade
 physics and Three.js 0.186.1 with WebGL, texture loading and a glTF model. Their
 normal dashboard has no engine imports. Version and environment results belong
