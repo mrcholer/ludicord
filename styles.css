@@ -1,0 +1,33 @@
+:root {
+  color-scheme: dark;
+  font: 1rem/1.55 system-ui, sans-serif;
+  background: #111223;
+  color: #f3f2ff;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+.wrap { width: min(100% - 2.5rem, 68rem); margin-inline: auto; }
+.header, .header nav, .brand, .actions { display: flex; align-items: center; gap: 1.2rem; flex-wrap: wrap; }
+.header { justify-content: space-between; padding-block: 1.1rem; border-bottom: 1px solid #393855; }
+.brand { gap: .55rem; font-weight: 750; color: inherit; text-decoration: none; }
+.brand img { object-fit: contain; border-radius: .45rem; }
+a { color: #cfcbff; text-underline-offset: .22em; }
+a:hover { color: white; }
+a:focus-visible { outline: 3px solid #d0cbff; outline-offset: 4px; }
+.hero { max-width: 48rem; padding-block: clamp(3rem, 9vw, 7rem) 3rem; }
+h1 { max-width: 13ch; margin: 0; font-size: clamp(2.4rem, 7.5vw, 5rem); line-height: 1.06; letter-spacing: -.045em; }
+.hero p { max-width: 54ch; font-size: 1.2rem; color: #cbc9e2; }
+.actions { margin-block: 1.65rem; }
+.primary { padding: .58rem 1rem; border-radius: .5rem; color: #141128; background: #ccc3ff; font-weight: 720; text-decoration: none; }
+.primary:hover { background: #e6e0ff; color: #141128; }
+pre { width: fit-content; max-width: 100%; margin: 0; padding: .85rem 1rem; border: 1px solid #393855; border-radius: .55rem; background: #1a1a31; white-space: pre-wrap; overflow-wrap: anywhere; }
+code { font: .96rem/1.65 ui-monospace, monospace; }
+.resources { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1rem; }
+.resources section { padding: 1.3rem; border: 1px solid #393855; border-radius: .7rem; background: #191a30; }
+h2 { margin: 0; font-size: 1.2rem; }
+.resources p { color: #cbc9e2; }
+.resources ul { margin-block-end: 0; padding-inline-start: 1.2rem; }
+.resources li + li { margin-top: .35rem; }
+.footer { margin-block-start: 3rem; padding-block: 1.1rem 2rem; border-top: 1px solid #393855; }
+.skip { position: absolute; top: .5rem; left: .5rem; padding: .5rem; background: #111223; }
+.skip:not(:focus) { clip-path: inset(50%); }
