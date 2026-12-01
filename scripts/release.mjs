@@ -9,6 +9,7 @@ import {
   writeFileSync,
 } from "node:fs";
 import path from "node:path";
+import { setTimeout as delay } from "node:timers/promises";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
 export const PUBLIC_REPOSITORY_NAME = "mrcholer/ludicord";
@@ -198,16 +199,14 @@ function compareVersions(left, right) {
   return 0;
 }
 
-async function publish() {
-  assertIdentity(process.env);
-  const release = loadRelease();
+export async function publishPackages(packages, lookup, publishTarball, pause = () => delay(5000)) {
   const existing = new Map();
-  for (const item of release.manifest.packages) {
-    const found = await registry(item.name, item.version);
+  for (const item of packages) {
+    const found = await lookup(item.name, item.version);
     if (found) {
       assertIntegrity(item.integrity, found.dist?.integrity);
     } else {
-      const latest = await registry(item.name, "latest");
+      const latest = await lookup(item.name, "latest");
       if (latest) {
         assert.ok(
           compareVersions(item.version, latest.version) > 0,
@@ -219,11 +218,41 @@ async function publish() {
   }
 
   let newlyPublished = false;
-  for (const item of release.manifest.packages) {
+  for (const item of packages) {
     if (existing.get(item.name)) {
       console.log(`${item.name}@${item.version} already matches; skipping`);
       continue;
     }
+    let publishError;
+    try {
+      await publishTarball(item);
+    } catch (error) {
+      // The registry can accept the upload even if the npm client reports failure.
+      publishError = error;
+    }
+    const attempts = publishError === undefined ? 36 : 6;
+    let verified = false;
+    for (let attempt = 0; attempt < attempts; attempt += 1) {
+      if (attempt > 0) await pause();
+      const found = await lookup(item.name, item.version);
+      if (found) {
+        assertIntegrity(item.integrity, found.dist?.integrity);
+        verified = true;
+        break;
+      }
+    }
+    if (!verified && publishError !== undefined) throw publishError;
+    assert.ok(verified, `${item.name}@${item.version} was not verified in npm`);
+    newlyPublished = true;
+    console.log(`Published and verified ${item.name}@${item.version}`);
+  }
+  return newlyPublished;
+}
+
+async function publish() {
+  assertIdentity(process.env);
+  const release = loadRelease();
+  const newlyPublished = await publishPackages(release.manifest.packages, registry, (item) =>
     command(
       "npm",
       [
@@ -238,21 +267,8 @@ async function publish() {
       ],
       root,
       true,
-    );
-    let verified = false;
-    for (let attempt = 0; attempt < 36; attempt += 1) {
-      const found = await registry(item.name, item.version);
-      if (found) {
-        assertIntegrity(item.integrity, found.dist?.integrity);
-        verified = true;
-        break;
-      }
-      await new Promise((resolve) => setTimeout(resolve, 5000));
-    }
-    assert.ok(verified, `${item.name}@${item.version} was not verified in npm`);
-    newlyPublished = true;
-    console.log(`Published and verified ${item.name}@${item.version}`);
-  }
+    ),
+  );
   if (process.env.GITHUB_OUTPUT) {
     appendFileSync(process.env.GITHUB_OUTPUT, `newly_published=${newlyPublished}\n`);
   }

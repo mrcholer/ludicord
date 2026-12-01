@@ -24,3 +24,5 @@ jobs:
           package-manager-cache: false
       - name: Validate repository records and links
         run: node scripts/validate-public-repo.mjs
+      - name: Test npm publish recovery
+        run: node --test scripts/release.test.mjs
