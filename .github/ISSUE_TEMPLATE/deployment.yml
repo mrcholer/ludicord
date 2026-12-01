@@ -1,0 +1,61 @@
+name: Discord setup or deployment issue
+description: Report a problem launching, authenticating, or connecting an Activity in Discord.
+title: "[Deployment]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check the [Discord setup guide](https://ludicord.extra.codes/docs/discord-setup/) and [troubleshooting guide](https://ludicord.extra.codes/docs/troubleshooting/) first. For setup questions, use [Discussions](https://github.com/mrcholer/ludicord/discussions).
+  - type: input
+    id: ludicord-version
+    attributes:
+      label: Installed Ludicord version
+      description: Run `npm ls ludicord` or use your package manager's equivalent.
+    validations:
+      required: true
+  - type: dropdown
+    id: discord-client
+    attributes:
+      label: Discord client
+      multiple: true
+      options:
+        - Desktop app
+        - Web browser
+        - Android
+        - iOS
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Where does it fail?
+      options:
+        - Activity launch or iframe loading
+        - Sign-in or session
+        - HTTP API
+        - WebSocket connection or reconnect
+        - Assets, layout, or input
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: How to reproduce
+      description: Include the steps, expected and actual results, host type, and whether the issue also occurs in a regular browser. A small public reproduction is helpful.
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Sanitized diagnostics
+      description: Include relevant errors and the result of `npx ludicord info --check` on 4.2.3 or later. Remove secret values, private URLs, local paths, IDs, cookies, and personal data.
+      render: text
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Ready to submit
+      options:
+        - label: I removed secrets and private or identifying data.
+          required: true

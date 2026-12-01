@@ -1,13 +1,12 @@
 # Updates and known limitations
 
-This page communicates current work, not release-date commitments.
+Follow [GitHub milestones](https://github.com/mrcholer/ludicord/milestones)
+for planned work and progress.
 
-## Latest stable release: 4.1.1
+## Latest stable release
 
-The current stable release is documented in the
-[4.1.1 release notes](releases/v4/4.1.1.md). The npm registry and
-[`releases/latest.md`](releases/latest.md) are the authority for what is
-currently available.
+See the [latest release notes](releases/latest.md) and the
+[npm package](https://www.npmjs.com/package/ludicord) for the published version.
 
 ## Current direction
 

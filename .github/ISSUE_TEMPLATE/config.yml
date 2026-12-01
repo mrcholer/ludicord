@@ -1,14 +1,14 @@
 blank_issues_enabled: false
 contact_links:
   - name: Documentation
-    url: https://ludicord.extra.codes/docs
+    url: https://ludicord.extra.codes/docs/
     about: Read the current guides and public API reference.
   - name: Ask a question
-    url: https://github.com/mrcholer/ludicord/discussions/categories/q-a
+    url: https://github.com/mrcholer/ludicord/discussions
     about: Get help from maintainers and the community.
   - name: Ludicord Discord server
     url: https://discord.gg/FzvXfvyPVe
     about: Join the community and contact a moderator.
   - name: Security reporting
     url: https://github.com/mrcholer/ludicord/blob/main/SECURITY.md
-    about: Report vulnerabilities privately; never post secrets in issues.
+    about: Use the private reporting instructions for vulnerabilities and sensitive information.
