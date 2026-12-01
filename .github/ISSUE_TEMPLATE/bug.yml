@@ -12,7 +12,7 @@ body:
     attributes:
       label: Ludicord version
       description: Use the exact installed version from `npm ls ludicord` or `ludicord --version`.
-      placeholder: 4.1.1
+      placeholder: 4.2.3
     validations:
       required: true
   - type: input
@@ -23,6 +23,14 @@ body:
       placeholder: Node 24, npm 12, Windows 11, development, Discord desktop
     validations:
       required: true
+  - type: dropdown
+    id: regression
+    attributes:
+      label: Did this work in a previous release?
+      options:
+        - "Yes"
+        - "No"
+        - "Unsure"
   - type: textarea
     id: problem
     attributes:
@@ -53,6 +61,11 @@ body:
       label: Sanitized diagnostics
       description: Remove tokens, cookies, IDs, private URLs, personal data, and local filesystem paths.
       render: shell
+  - type: input
+    id: last-working-version
+    attributes:
+      label: Last known working version
+      description: If this is a regression, include the last version you tested successfully.
   - type: checkboxes
     id: confirmation
     attributes:

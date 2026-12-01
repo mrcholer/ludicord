@@ -24,6 +24,5 @@ body:
     id: version
     attributes:
       label: Ludicord version
-      placeholder: 4.1.1
-    validations:
-      required: true
+      description: Include the affected version if the report concerns version-specific behavior.
+      placeholder: 4.2.3

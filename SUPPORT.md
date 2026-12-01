@@ -1,6 +1,9 @@
 # Support
 
-Read [troubleshooting](docs/troubleshooting.md), then search the [issue tracker](https://github.com/mrcholer/ludicord/issues) before opening a new issue.
+Start with the [troubleshooting guide](docs/troubleshooting.md) or the
+[Wiki](https://github.com/mrcholer/ludicord/wiki). Search the
+[issue tracker](https://github.com/mrcholer/ludicord/issues), then choose the
+[form that matches your report](https://github.com/mrcholer/ludicord/issues/new/choose).
 
 Include:
 
@@ -10,7 +13,8 @@ Include:
 - Sanitized error text and relevant configuration with all secret values removed.
 
 Run `ludicord info`, `ludicord routes`, `ludicord lint`, and a production
-`ludicord build` locally. Review their output before sharing; redact local
+`ludicord build` locally. Use `ludicord info --check` on 4.2.3 or later for
+production setup diagnostics. Review the output before sharing and redact local
 paths, user/guild/channel IDs, and sensitive data.
 
 Never attach `.env` files, credentials, cookies, access tokens, private source archives or customer data. Use a small example you have permission to share.
