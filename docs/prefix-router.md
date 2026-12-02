@@ -1,6 +1,6 @@
 # Page scopes and optional prefix navigation
 
-> Documentation for Ludicord 4.2.4. See [release status](../releases/README.md).
+> Documentation for Ludicord 4.2.5. See [release status](../releases/README.md).
 
 ## Choose the simplest structure
 

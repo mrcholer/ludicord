@@ -1,6 +1,6 @@
 # Upgrading to Ludicord 4.2.4
 
-> Documentation for Ludicord 4.2.4. See [release status](../releases/README.md).
+> Documentation for Ludicord 4.2.5. See [release status](../releases/README.md).
 
 Check that both 4.2.4 packages are available before upgrading:
 
