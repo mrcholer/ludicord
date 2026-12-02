@@ -14,6 +14,12 @@
 
 The full-stack React framework and CLI for Discord Activities.
 
+[Documentation](https://ludicord.extra.codes/docs/) ·
+[GitHub Pages](https://mrcholer.github.io/ludicord/) ·
+[Wiki](https://github.com/mrcholer/ludicord/wiki) ·
+[Discussions](https://github.com/mrcholer/ludicord/discussions) ·
+[Report an issue](https://github.com/mrcholer/ludicord/issues/new/choose)
+
 Ludicord 4.0 introduces unified file-system routing: `page.tsx` for pages, `route.ts` for HTTP, `socket.ts` for WebSockets, and `embed.tsx` for hash screens owned by their nearest page. Use at most one route file per directory. Existing V3 applications retain a compatibility path.
 
 ```bash
