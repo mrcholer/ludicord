@@ -10,12 +10,12 @@ See the [latest release notes](releases/latest.md) and the
 
 ## Reliability update
 
-Ludicord 4.2.4 is the current npm release. It includes the query and CLI fixes,
-along with compatible dependency updates. [4.2.4 release notes](releases/v4/4.2.4.md)
+Ludicord 4.2.5 is the current npm release. The dev server now detects
+configuration and environment saves made during startup. [4.2.5 release notes](releases/v4/4.2.5.md)
 
 - Activity queries report timeouts during retry backoff and preserve cached data. The CLI discovers config-free projects with only nested Activity pages and shares setup warnings with the production server. [Runtime and CLI milestone](https://github.com/mrcholer/ludicord/milestone/1)
 - The publish workflow verifies staged tarball integrity and can resume after a partial npm publish. [Release automation milestone](https://github.com/mrcholer/ludicord/milestone/2)
-- Chromium CI covers production Activity launch, automatic WebSocket reconnect, and Phaser and Three.js Fast Refresh and cleanup. Live validation on a physical phone and with two concurrent Discord users remains open. [Discord and renderer milestone](https://github.com/mrcholer/ludicord/milestone/3)
+- Chromium CI covers production Activity launch, two-client room membership and shared state, automatic WebSocket reconnect, and Phaser and Three.js Fast Refresh and cleanup. Live validation on a physical phone and with two concurrent Discord users remains open. [Discord and renderer milestone](https://github.com/mrcholer/ludicord/milestone/3)
 
 ## Current direction
 
