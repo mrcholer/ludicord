@@ -30,6 +30,8 @@ Use `npx ludicord` inside an application where the package is already installed.
 
 In Ludicord 4.2.4, project discovery supports config-free Activities whose pages are all nested under `app/`. The `info --check` command shares Discord client ID resolution and startup warnings with the production server.
 
+In Ludicord 4.2.5, `dev` detects configuration and environment saves made during startup or immediately when it prints `Ready`. These saves trigger the usual controlled restart.
+
 Generated V4 projects intentionally keep only `dev`, `build`, and `start` in `package.json`. Run advanced commands through the project's package runner, for example `pnpm exec ludicord routes` or `npx ludicord lint`. In V4, `routes` prints the page and embed ownership tree, and `info` reports the page-scope count and total owned embeds. Use `ludicord --help` as the authority for flags supported by the installed version.
 
 ## Project generator
