@@ -3,60 +3,141 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Start building a Discord Activity with Ludicord. Find the official documentation, examples, releases, and community support.">
-  <title>Ludicord on GitHub</title>
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="Build Discord Activities with Ludicord, the full-stack React and TypeScript framework for Discord. Explore real projects and start your own.">
+  <title>Ludicord — Build Discord Activities with React</title>
+  <link rel="canonical" href="https://mrcholer.github.io/ludicord/">
   <link rel="icon" href="logo.png" type="image/png">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="wrap header">
-    <a class="brand" href="./"><img src="logo.png" alt="" width="36" height="36"> Ludicord</a>
-    <nav aria-label="Project links">
-      <a href="https://github.com/mrcholer/ludicord">GitHub</a>
-      <a href="https://ludicord.extra.codes/docs/">Docs</a>
-    </nav>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./"><img src="logo.png" alt="" width="32" height="32">Ludicord</a>
+      <nav aria-label="Main navigation">
+        <a href="https://ludicord.extra.codes/docs/">Docs</a>
+        <a href="https://ludicord.extra.codes/showcase/">Showcase</a>
+        <a href="https://github.com/mrcholer/ludicord">GitHub</a>
+      </nav>
+      <a class="button button-primary header-action" href="https://ludicord.extra.codes/docs/getting-started/">Get started</a>
+    </div>
   </header>
-  <main id="main" class="wrap">
+
+  <main id="main" tabindex="-1">
     <section class="hero" aria-labelledby="title">
-      <h1 id="title">Build a Discord Activity with React</h1>
-      <p>Ludicord gives you routing, authentication, HTTP endpoints, and WebSockets in one TypeScript project.</p>
-      <div class="actions">
-        <a class="primary" href="https://ludicord.extra.codes/docs/getting-started/">Get started</a>
-        <a href="https://github.com/mrcholer/ludicord/tree/main/examples/full-stack-starter">View the example</a>
+      <input class="motion-toggle" type="checkbox" id="pause-motion">
+      <label class="motion-control" for="pause-motion">Pause background motion</label>
+      <div class="hero-art" aria-hidden="true">
+        <div class="showcase-wall">
+          <div class="wall-column">
+            <img src="showcase/disfighters-tournament.webp" alt="" width="640" height="360">
+            <img src="showcase/hooded-hero-race.webp" alt="" width="640" height="360">
+            <img src="showcase/tier-together.webp" alt="" width="640" height="360">
+            <img src="showcase/disfighters-lobby.webp" alt="" width="640" height="360">
+          </div>
+          <div class="wall-column">
+            <img src="showcase/hooded-hero-lobby.webp" alt="" width="640" height="360">
+            <img src="showcase/disfighters-gameplay.webp" alt="" width="640" height="360">
+            <img src="showcase/disfighters-tournament.webp" alt="" width="640" height="360">
+            <img src="showcase/tier-together.webp" alt="" width="640" height="360">
+          </div>
+          <div class="wall-column">
+            <img src="showcase/tier-together.webp" alt="" width="640" height="360">
+            <img src="showcase/hooded-hero-race.webp" alt="" width="640" height="360">
+            <img src="showcase/disfighters-lobby.webp" alt="" width="640" height="360">
+            <img src="showcase/disfighters-gameplay.webp" alt="" width="640" height="360">
+          </div>
+          <div class="wall-column">
+            <img src="showcase/disfighters-gameplay.webp" alt="" width="640" height="360">
+            <img src="showcase/disfighters-lobby.webp" alt="" width="640" height="360">
+            <img src="showcase/hooded-hero-lobby.webp" alt="" width="640" height="360">
+            <img src="showcase/hooded-hero-race.webp" alt="" width="640" height="360">
+          </div>
+          <div class="wall-column">
+            <img src="showcase/hooded-hero-race.webp" alt="" width="640" height="360">
+            <img src="showcase/tier-together.webp" alt="" width="640" height="360">
+            <img src="showcase/disfighters-gameplay.webp" alt="" width="640" height="360">
+            <img src="showcase/disfighters-tournament.webp" alt="" width="640" height="360">
+          </div>
+        </div>
       </div>
-      <pre><code>npx create-ludicord-app@latest my-activity</code></pre>
+      <div class="wrap hero-content">
+        <img class="hero-logo" src="logo.png" width="80" height="80" alt="">
+        <h1 id="title">Build Discord Activities with React.</h1>
+        <p>Ludicord brings typed Discord data, authentication, HTTP APIs, and realtime rooms into one React and TypeScript project.</p>
+        <div class="actions">
+          <a class="button button-primary" href="https://ludicord.extra.codes/docs/getting-started/">Get started <span aria-hidden="true">→</span></a>
+          <a class="button button-secondary" href="#why">Why Ludicord?</a>
+        </div>
+        <a class="showcase-link" href="https://ludicord.extra.codes/showcase/">Explore the projects in this showcase <span aria-hidden="true">↗</span></a>
+      </div>
     </section>
-    <section class="resources" aria-label="Resources">
-      <section>
-        <h2>Build and deploy</h2>
-        <p>Set up the Discord application, test locally, and prepare your production build.</p>
+
+    <div class="content">
+      <section class="wrap why" id="why" aria-labelledby="why-title">
+        <p class="eyebrow">Why Ludicord</p>
+        <h2 id="why-title">One project for the whole Activity.</h2>
+        <p class="section-intro">Use familiar React components and file conventions while Ludicord handles Discord integration, session setup, and realtime room membership.</p>
+        <div class="features">
+          <article class="feature">
+            <h3>Typed Discord context</h3>
+            <p>Read users, channels, guilds, participants, and layout through typed React hooks as Discord makes that data available.</p>
+            <a href="https://ludicord.extra.codes/docs/discord-data/">Discord data <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="feature">
+            <h3>Built-in authentication</h3>
+            <p>Keep Discord OAuth secrets on the server and use verified session context in your protected routes.</p>
+            <a href="https://ludicord.extra.codes/docs/authentication/">Authentication <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="feature">
+            <h3>File-based routing</h3>
+            <p>Define React pages, embed screens, HTTP APIs, and WebSockets by file convention, all served from one Node server.</p>
+            <a href="https://ludicord.extra.codes/docs/project-structure/">Project structure <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="feature">
+            <h3>Activity-scoped state</h3>
+            <p>Share small pieces of state with participants in the same Activity instance. Ludicord handles who belongs to the room.</p>
+            <a href="https://ludicord.extra.codes/docs/shared-state/">Shared state <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </section>
+
+      <section class="wrap start" aria-labelledby="start-title">
+        <div>
+          <h2 id="start-title">Start your first Activity.</h2>
+          <pre><code>npx create-ludicord-app@latest my-activity</code></pre>
+        </div>
+        <div class="actions">
+          <a class="button button-primary" href="https://ludicord.extra.codes/docs/getting-started/">Quick start <span aria-hidden="true">→</span></a>
+          <a class="button button-secondary" href="https://github.com/mrcholer/ludicord/tree/main/examples/full-stack-starter">View the example</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="./"><img src="logo.png" alt="" width="32" height="32">Ludicord</a>
+      <nav aria-label="Project resources">
         <ul>
           <li><a href="https://ludicord.extra.codes/docs/discord-setup/">Discord setup</a></li>
           <li><a href="https://ludicord.extra.codes/docs/cli/">CLI reference</a></li>
           <li><a href="https://github.com/mrcholer/ludicord/wiki">GitHub Wiki</a></li>
+          <li><a href="https://www.npmjs.com/package/ludicord">npm</a></li>
         </ul>
-      </section>
-      <section>
-        <h2>Releases and roadmap</h2>
-        <p>Check what shipped and follow the next maintenance work.</p>
         <ul>
           <li><a href="https://github.com/mrcholer/ludicord/releases/latest">Latest release</a></li>
           <li><a href="https://ludicord.extra.codes/changelog/">Changelog</a></li>
           <li><a href="https://github.com/mrcholer/ludicord/milestones">Milestones</a></li>
         </ul>
-      </section>
-      <section>
-        <h2>Get help</h2>
-        <p>Ask about your project or send a reproducible report to the maintainers.</p>
         <ul>
           <li><a href="https://github.com/mrcholer/ludicord/discussions">Discussions</a></li>
           <li><a href="https://github.com/mrcholer/ludicord/issues/new/choose">Report an issue</a></li>
           <li><a href="https://github.com/mrcholer/ludicord/blob/main/SECURITY.md">Security reporting</a></li>
         </ul>
-      </section>
-    </section>
-  </main>
-  <footer class="wrap footer"><a href="https://www.npmjs.com/package/ludicord">Ludicord on npm</a></footer>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>
