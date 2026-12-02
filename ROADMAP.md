@@ -10,8 +10,8 @@ See the [latest release notes](releases/latest.md) and the
 
 ## Reliability update
 
-The source and release workflow changes below have merged. Ludicord 4.2.3
-remains the current npm release.
+Ludicord 4.2.4 is the current npm release. It includes the query and CLI fixes,
+along with compatible dependency updates. [4.2.4 release notes](releases/v4/4.2.4.md)
 
 - Activity queries report timeouts during retry backoff and preserve cached data. The CLI discovers config-free projects with only nested Activity pages and shares setup warnings with the production server. [Runtime and CLI milestone](https://github.com/mrcholer/ludicord/milestone/1)
 - The publish workflow verifies staged tarball integrity and can resume after a partial npm publish. [Release automation milestone](https://github.com/mrcholer/ludicord/milestone/2)

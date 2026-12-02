@@ -1,19 +1,21 @@
-# Upgrading to Ludicord 4.2.3
+# Upgrading to Ludicord 4.2.4
 
 > Documentation for Ludicord 4.2.4. See [release status](../releases/README.md).
 
-Check that both 4.2.3 packages are available before upgrading:
+Check that both 4.2.4 packages are available before upgrading:
 
 ```bash
 npm view ludicord version
 npm view create-ludicord-app version
 ```
 
-Update an existing application's framework dependency with `npm install ludicord@4.2.3` (or your package-manager equivalent), update its lockfile, and create a fresh production build. The generator is for new projects; do not run it over an existing non-empty application. Existing V3 trees remain supported through legacy compatibility mode; follow [the routing migration](migration-v4.md) before switching file conventions.
+Update an existing application's framework dependency with `npm install ludicord@4.2.4` (or your package-manager equivalent), update its lockfile, and create a fresh production build. The generator is for new projects; do not run it over an existing non-empty application. Existing V3 trees remain supported through legacy compatibility mode; follow [the routing migration](migration-v4.md) before switching file conventions.
 
-## CLI diagnostics in 4.2.3
+## Reliability and dependency updates in 4.2.4
 
-Projects using app/page.tsx can run the CLI without a config file. Use `ludicord info --check` to verify local production settings.
+Projects can run the CLI without a config file when their Activity pages are nested under `app/`. Use `ludicord info --check` to review local production settings and startup warnings.
+
+For npm projects with an existing lockfile, run `npm update cross-spawn body-parser proxy-addr qs` after upgrading. Activity queries now report a timeout during retry backoff and retain cached data.
 
 ## Browser dependency compatibility in 4.2.2
 
@@ -60,4 +62,4 @@ Use `useWSDiagnostics()` for connection snapshots and `useActivityPerformance({ 
 - Every expected prefix pathname and default embed URL returns the correct shell.
 - Unknown production prefixes return 404 instead of falling through to an unrelated scope.
 
-Back up your current lockfile and keep the last deployable build for rollback. Review the detailed [V4 migration guide](migration-v4.md), [plugins and WebAssembly](plugins.md), [4.2.3 release notes](../releases/v4/4.2.3.md), [security](security.md), and [deployment](deployment.md).
+Back up your current lockfile and keep the last deployable build for rollback. Review the detailed [V4 migration guide](migration-v4.md), [plugins and WebAssembly](plugins.md), [4.2.4 release notes](../releases/v4/4.2.4.md), [security](security.md), and [deployment](deployment.md).

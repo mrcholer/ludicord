@@ -101,6 +101,8 @@ export default function Profile({ userId }: { userId: string }) {
 
 The result includes `data`, `status`, `error`, `updatedAt`, `refetch()`, and `mutate()`. The API route must still authenticate and authorize the request; a client cache is not a security boundary.
 
+When a timeout expires during retry backoff, the query enters `error` and retains cached data. A successful `refetch()` replaces the cached result.
+
 ## Shared Activity state
 
 ```tsx
