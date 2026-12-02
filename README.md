@@ -14,12 +14,6 @@
 
 The full-stack React framework and CLI for Discord Activities.
 
-[Documentation](https://ludicord.extra.codes/docs/) ·
-[GitHub Pages](https://mrcholer.github.io/ludicord/) ·
-[Wiki](https://github.com/mrcholer/ludicord/wiki) ·
-[Discussions](https://github.com/mrcholer/ludicord/discussions) ·
-[Report an issue](https://github.com/mrcholer/ludicord/issues/new/choose)
-
 Ludicord 4.0 introduces unified file-system routing: `page.tsx` for pages, `route.ts` for HTTP, `socket.ts` for WebSockets, and `embed.tsx` for hash screens owned by their nearest page. Use at most one route file per directory. Existing V3 applications retain a compatibility path.
 
 ```bash
@@ -62,7 +56,3 @@ large projects with independent surfaces or a concrete need for separate
 pathname entry points, shells, or provider lifetimes.
 
 Ludicord 4.2 adds configurable realtime recovery and data-only diagnostics: `useWSDiagnostics()` exposes connection latency and retries, while `useActivityPerformance({ enabled, sampleIntervalMs })` exposes optional frame samples and startup timings. Developers control sampling and build their own UI. See [WebSockets](https://ludicord.extra.codes/docs/websockets) and [performance data](https://ludicord.extra.codes/docs/development).
-
-## Full-stack example
-
-Explore the [full-stack starter](examples/full-stack-starter) for an Activity with authenticated HTTP and WebSocket routes. See [example instructions](examples/README.md) to install and run it.

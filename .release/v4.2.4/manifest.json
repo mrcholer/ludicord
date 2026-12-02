@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "version": "4.2.4",
+  "packages": [
+    {
+      "name": "ludicord",
+      "version": "4.2.4",
+      "filename": "ludicord-4.2.4.tgz",
+      "integrity": "sha512-3oiHtmRL1rfZuZ5S5D9j1T8ciidwJ9hcvLVZp/a8x75nIpLM1fLps4AfKEXTX/1JFKx7zEbA3i18Ewx5McNA/Q=="
+    },
+    {
+      "name": "create-ludicord-app",
+      "version": "4.2.4",
+      "filename": "create-ludicord-app-4.2.4.tgz",
+      "integrity": "sha512-ruc0mEg430ftsOO7HWjkuCeKgRA3rdgyPj1qE1nUPzA6RehZWnmQNhJ1IhQrNgqZLYbwYohHEtEi0g9F0kuitg=="
+    }
+  ],
+  "notes": "CHANGELOG.md"
+}
