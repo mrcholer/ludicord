@@ -1,6 +1,6 @@
 # Participants
 
-> Documentation for Ludicord 4.3.0. See [release status](../releases/README.md).
+> Documentation for Ludicord 4.3.1. See [release status](../releases/README.md).
 
 
 ```tsx

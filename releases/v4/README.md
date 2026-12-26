@@ -1,5 +1,6 @@
 # Ludicord v4 releases
 
+- [Ludicord 4.3.1](4.3.1.md)
 - [Ludicord 4.3.0](4.3.0.md)
 - [Ludicord 4.2.5](4.2.5.md)
 - [Ludicord 4.2.4](4.2.4.md)
