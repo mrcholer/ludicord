@@ -65,4 +65,4 @@ Ludicord 4.2 adds configurable realtime recovery and data-only diagnostics: `use
 
 ## Full-stack example
 
-Explore the [full-stack starter](examples/full-stack-starter) for an Activity with authenticated HTTP and WebSocket routes. See [example instructions](examples/README.md) to install and run it.
+Explore the [full-stack starter](https://github.com/mrcholer/ludicord/tree/main/examples/full-stack-starter) for an Activity with authenticated HTTP and WebSocket routes.
