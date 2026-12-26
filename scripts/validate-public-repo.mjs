@@ -133,7 +133,9 @@ function validateCommunityAndExamples() {
   ]) {
     assert.ok(existsSync(path.join(root, file)), `Missing community or example file: ${file}`);
   }
-  const currentVersion = json(".release", "current.json").version;
+  // Staging advances .release/current.json before finalize updates the example and published types together.
+  const currentVersion = json("types", "latest.json").version;
+  assert.match(currentVersion, stableVersion);
   const example = json("examples", "full-stack-starter", "package.json");
   assert.equal(example.private, true, "Public examples must not be publishable packages");
   assert.equal(example.dependencies?.ludicord, `^${currentVersion}`, "The full-stack example must track the current stable release");
